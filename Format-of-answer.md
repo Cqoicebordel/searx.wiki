@@ -77,9 +77,9 @@ Every theme will receive an object in the format of this JSON-like representatio
             {
             "path" : "Path in the repository to the file",
             "filename" : "Name of the file from which the source are extracted",
-            "snippets" : [
+            "*snippets" : [
                 {
-                "lines" : [{lineno : "code"}]
+                "*lines" : [{*lineno : "*code"}]
                 }]
             }]
         }
