@@ -20,20 +20,25 @@ Every theme will receive an object in the format of this JSON-like representatio
         "thumb_url" : "URL of the thumbnail",
         "title" : "Title of the image",
         "caption" : "text specific to the picture",
+        "pubdate": {"Date in the RFC 3339 format", "Visual representation of date"},
         "width" : 1280,
         "height" : 722,
+        "licence" : "licence of image"
         }
     ],
     "texts" : [
         {
         "title" : "Title of the text",
-        "*body" : "Body of the text"
+        "*body" : "Body of the text",
+        "pubdate": {"Date in the RFC 3339 format", "Visual representation of date"},
         }
     ],
     "audios" : [
         {
         "°url" : "URL of a true audio file (*.mp3, *.wav)",
         "°player_url" : "URL of a player instead of the file",
+        "thumb_url" : "URL of the thumbnail",
+        "pubdate": {"Date in the RFC 3339 format", "Visual representation of date"},
         "name" : "Name to use instead of the filename",
         "length" : 125, // in seconds
         }
@@ -42,6 +47,8 @@ Every theme will receive an object in the format of this JSON-like representatio
         {
         "°url" : "URL of a true video file (*.mp4, *.avi)",
         "°player_url" : "URL of a player instead of the file",
+        "thumb_url" : "URL of the thumbnail",
+        "pubdate": {"Date in the RFC 3339 format", "Visual representation of date"},
         "name" : "Name to use instead of the filename",
         "width" : 1280,
         "height" : 722,
@@ -52,6 +59,7 @@ Every theme will receive an object in the format of this JSON-like representatio
         {
         "magnet_url" : "URL to the magnet 'file'",
         "torrent_url" : "URL to the torrent file",
+        "pubdate": {"Date in the RFC 3339 format", "Visual representation of date"},
         "seed" : 125,
         "peer" : 45,
         "size" : "Visual representation of size (700MB, 850Go...)",
@@ -72,11 +80,14 @@ Every theme will receive an object in the format of this JSON-like representatio
         {
         "name" : "Name of the source project",
         "repository" : "Visual representation of the repository 'git://example.com/example.git'",
-        "language" : "Java, C++, Python...",
+        "licence" : "licence of code",
+        "language" : "main language of project - Java, C++, Python...",
         "files" : [
             {
             "path" : "Path in the repository to the file",
             "filename" : "Name of the file from which the source are extracted",
+            "language" : "Java, C++, Python...",
+            "pubdate": {"Date in the RFC 3339 format", "Visual representation of date"},
             "*snippets" : [
                 {
                 "*lines" : [{*lineno : "*code"}]
@@ -91,3 +102,7 @@ Every theme will receive an object in the format of this JSON-like representatio
 Every field marked with `*` is required.  
 Either fields marked with `°` are required. It may be both.  
 Of course, the marked fields are required if created (you don't have to fill the author name if you haven't created the author field).
+
+Questions:
+
+* @pointhi Should we update the code-part, to be filled with informations about the project if possible, like bugtracker,...?
