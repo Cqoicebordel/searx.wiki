@@ -88,6 +88,6 @@ Every theme will receive an object in the format of this JSON-like representatio
 ]
 ```
 
-Field marked with `*` is required.
-Either fields marked with `°` are required. It may be both.
+Every field marked with `*` is required.  
+Either fields marked with `°` are required. It may be both.  
 Of course, the marked fields are required if created (you don't have to fill the author name if you haven't created the author field).
