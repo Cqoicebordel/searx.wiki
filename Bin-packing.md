@@ -3,13 +3,13 @@ To display the core blocks, we have two steps to execute :
 First, we have to decide what size will have each block.
 We give each core possible sizes, and explore all possibilities. Total must be minimal, and int.
 Order by size.
-Text : {1, 0.75, 0.5}
-Image : {0.5, 0.25}
-Audio : {1, 0.5}
-Video : {1}
-Torrent : {1, 0.5}
-Map : {1}
-Code : {1}
+Text : {1, 0.75, 0.5}  
+Image : {0.5, 0.25}  
+Audio : {1, 0.5}  
+Video : {1}  
+Torrent : {1, 0.5}  
+Map : {1}  
+Code : {1}  
 
 Secondly, we execute bin packing algorithm.
 Example in JS : 
