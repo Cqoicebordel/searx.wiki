@@ -46,3 +46,5 @@ Packer.prototype = {
   }
 }
 ```
+
+In a few words : we try to fill the space with the biggest pieces, then go to the smaller ones until it fits. When no piece fits, we open a new line and start again.
